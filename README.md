@@ -8,7 +8,7 @@
 
 ## Download
 
-**[Download the latest beta](https://github.com/ShystersApps/goblinventory/releases/latest)** and pick `Goblinventory-Setup-<version>.exe` (about 115 MB).
+**[Download the newest beta](https://github.com/ShystersApps/goblinventory/releases)**: open the top release and pick `Goblinventory-Setup-<version>.exe` (about 116 MB). The `Goblinventory-Update-...` file is for the built-in updater; you don't need it.
 
 - Windows 10 or 11, 64-bit.
 - Installs for your Windows account only. No admin rights needed.
@@ -37,7 +37,9 @@ Goblinventory is MediaShelf's successor. The first time Goblinventory starts, it
 
 ## Updating
 
-Run the newer installer over the old one. It updates in place and keeps your library and settings.
+From beta.8 on, Goblinventory checks for new versions by itself. When one is out, the goblin tells you ("The goblin found a new crate"), and nothing installs until you click **Update now** and then **Restart**. You can change this, or check by hand, in **Settings > Updates**.
+
+Running the newer `Goblinventory-Setup` installer over the old one works too. Either way it updates in place and keeps your library and settings.
 
 ## Uninstalling
 

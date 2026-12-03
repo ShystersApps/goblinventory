@@ -1,8 +1,12 @@
 # Changelog
 
-All Goblinventory test builds, newest first. Dates are 2026. Only the newest beta is published here; earlier ones were private test builds.
+All Goblinventory test builds, newest first. Dates are 2026. beta.8 was the first published here; earlier ones were private test builds.
 
-## 0.1.0-beta.7 (3 Dec) — first public test build
+## 0.1.0-beta.8 (3 Dec): first public test build
+
+- **Built-in updates:** Goblinventory checks GitHub for new versions. The goblin tells you when there is one ("The goblin found a new crate"), with **Update now**, **Later** and **What changed?**. Nothing installs until you click; then **Restart** finishes it. Settings > Updates: check automatically, download in the background, install when closing (off), Beta or Stable channel, and Check now.
+
+## 0.1.0-beta.7 (3 Dec)
 
 - **Tray and start-up:** a tray icon (Open / Quit). With "Close to tray" on (the default) the X hides the window instead of quitting. "Start with Windows" opens Goblinventory quietly in the tray when you sign in. Both are in Settings > Desktop app.
 - **New installer:** the ShysApps installer stage. Grubbin walks in with a crate and fills the shelves as files really copy, with a plain status line underneath, an options page (shortcuts, start with Windows, close to tray), a checklist that only ticks what it found on disk, and a purple gem that does nothing.
