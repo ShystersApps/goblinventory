@@ -71,4 +71,6 @@ Every beta and what changed: **[CHANGELOG.md](CHANGELOG.md)**.
 
 Made by ShysApps (Bry Shy). Free to use for testing; see **[LICENSE.md](LICENSE.md)**. Open-source parts and data sources: **[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)**.
 
+Goblinventory is free. If it helps tame your hoard, you can [buy the goblins a coffee](https://buymeacoffee.com/shysapps). Totally optional.
+
 This product uses the TMDB API but is not endorsed or certified by TMDB. TV data from TVmaze (CC BY-SA).
