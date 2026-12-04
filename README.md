@@ -4,7 +4,11 @@
 
 > This is a **free test build** for friends and family. It works, but it is still a beta: expect rough edges, and tell us what breaks.
 
-![The Goblinventory installer](docs/installer-options.png)
+![Goblinventory Home: the hoard, its rooms and new arrivals](docs/screenshot-home.png)
+
+![The Movies room](docs/screenshot-movies.png)
+
+*Screenshots use a demo library with placeholder art and made-up drives.*
 
 ## Download
 
@@ -15,6 +19,8 @@
 - Each release lists the file's SHA-256 checksum if you want to check the download.
 
 ## Installing
+
+![The Goblinventory installer](docs/installer-options.png)
 
 1. Run `Goblinventory-Setup-<version>.exe`.
 2. Windows will probably say **"Windows protected your PC"**. The installer is not code-signed yet (signing costs money; it will come before a paid release). Click **More info**, then **Run anyway**.
